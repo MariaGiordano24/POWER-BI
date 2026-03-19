@@ -89,4 +89,4 @@ Il report è stato sviluppato utilizzando Power BI, applicando le best practice 
 
 ## 👩‍💻 Autore
 
-Maria
+Maria Giordano
